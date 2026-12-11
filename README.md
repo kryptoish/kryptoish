@@ -32,7 +32,7 @@ Some things I've done...
 - <a href="https://www.nanopulseos.org/">nanopulseOS</a>
 - <a href="https://github.com/kryptoish/crowbar-interpretor">crowbar-interpretor</a>
 - <a href="https://www.csdcms.ca/">CANSAT</a>
-- <a href="https://github.com/kryptoish/runix.cloud">Runix.cloud</a> - (might retire)
+- <a href="https://github.com/kryptoish/runix.cloud">Runix.cloud</a> - (Currently down)
 - <a href="https://www.krishthakur.com/work/Auto-Crawler">Auto-Crawler</a>
 
 </pre>
